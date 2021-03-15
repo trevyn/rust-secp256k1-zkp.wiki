@@ -22,10 +22,10 @@ Key:
 - [ ] `+` `no_std_test/` added; do we care about this?
 - [ ] `m` `src/constants.rs` easy
 - [ ] `+` `src/context.rs`
-- [ ] `m` `src/ecdh.rs`
-- [ ] `-` `src/ffi.rs`
-- [ ] `m` `src/key.rs`
-- [ ] `m` `src/lib.rs`
-- [ ] `m` `src/macros.rs`
+- [ ] `m` `src/ecdh.rs` trivial `zkp` changes
+- [ ] `-` `src/ffi.rs` not sure where this moved to, significant `zkp` changes
+- [ ] `m` `src/key.rs` many `zkp` changes, but looks straightforward enough
+- [ ] `m` `src/lib.rs` big, but possibly not too bad
+- [ ] `m` `src/macros.rs` looks straightforward
 - [ ] `+` `src/recovery.rs`
-- [ ] `m` `src/schnorr.rs → src/schnorrsig.rs`
+- [ ] `m` `src/schnorr.rs → src/schnorrsig.rs` deleted in `zkp`, did it move anywhere?
