@@ -20,5 +20,12 @@ Key:
 - [ ] `depend/secp256k1/` branched into `secp256k1-sys/depend/secp256k1/` and `secp256k1-zkp` submodule, will address separately
 - [ ] `+` `examples/` added; do we care about these?
 - [ ] `+` `no_std_test/` added; do we care about this?
-- [ ] `+` `secp256k1-sys/` added
-- [ ] `m` `build.rs → secp256k1-sys/build.rs` small changes
+- [ ] `m` `src/constants.rs` easy
+- [ ] `+` `src/context.rs`
+- [ ] `m` `src/ecdh.rs`
+- [ ] `-` `src/ffi.rs`
+- [ ] `m` `src/key.rs`
+- [ ] `m` `src/lib.rs`
+- [ ] `m` `src/macros.rs`
+- [ ] `+` `src/recovery.rs`
+- [ ] `m` `src/schnorr.rs → src/schnorrsig.rs`
