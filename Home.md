@@ -12,5 +12,11 @@ Key:
 
 ---
 
-- [ ] `+` `.github/workflows/rust.yml`
-- [ ] `m` `Cargo.toml` looks straightforward
+- [ ] `+` `.github/workflows/rust.yml` Some CI tests — do we want to pull these in?
+- [ ] `m` `Cargo.toml` looks straightforward enough
+- [ ] `+` `contrib/test.sh`
+- [ ] `-` `depend` dir removed
+
+
+
+- `secp256k1-sys` created
