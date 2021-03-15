@@ -1,3 +1,5 @@
+Branch point is [rust-bitcoin/rust-secp256k1 @ `d0dc0f8`](https://github.com/rust-bitcoin/rust-secp256k1/tree/d0dc0f8)
+
 Merging changes from [rust-bitcoin/rust-secp256k1 `d0dc0f8...4ae0e7e`](https://github.com/rust-bitcoin/rust-secp256k1/compare/d0dc0f8...4ae0e7e#files_bucket)
 
 while referring to diff [mimblewimble/rust-secp256k1-zkp `d0dc0f8...7083355`](https://github.com/mimblewimble/rust-secp256k1-zkp/compare/d0dc0f8...7083355#files_bucket)
@@ -15,8 +17,8 @@ Key:
 - [ ] `+` `.github/workflows/rust.yml` Some CI tests — do we want to pull these in?
 - [ ] `m` `Cargo.toml` looks straightforward enough
 - [ ] `+` `contrib/test.sh`
-- [ ] `-` `depend` dir removed
-
-
-
-- `secp256k1-sys` created
+- [ ] `depend/secp256k1/` branched into `secp256k1-sys/depend/secp256k1/` and `secp256k1-zkp` submodule, will address separately
+- [ ] `+` `examples/` added; do we care about these?
+- [ ] `+` `no_std_test/` added; do we care about this?
+- [ ] `+` `secp256k1-sys/` added
+- [ ] `m` `build.rs → secp256k1-sys/build.rs` small changes
